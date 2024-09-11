@@ -4,4 +4,4 @@
 
 ### Footer
 
-### [Contacat](Contact)
+### [Contact](Contact)
